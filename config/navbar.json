@@ -1,0 +1,52 @@
+{
+  "version": "1.0.0",
+  "brandTitle": "Master CMS Site",
+  "showSearchInNav": true,
+  "items": [
+    {
+      "id": "nav_home",
+      "name": "Home",
+      "url": "/",
+      "icon": "home",
+      "enabled": true,
+      "order": 0,
+      "children": []
+    },
+    {
+      "id": "nav_posts",
+      "name": "Articles",
+      "url": "/posts/",
+      "icon": "article",
+      "enabled": true,
+      "order": 1,
+      "children": []
+    },
+    {
+      "id": "nav_about",
+      "name": "About",
+      "url": "/pages/about/",
+      "icon": "info",
+      "enabled": true,
+      "order": 2,
+      "children": []
+    },
+    {
+      "id": "nav_contact",
+      "name": "Contact",
+      "url": "/pages/contact/",
+      "icon": "mail",
+      "enabled": true,
+      "order": 3,
+      "children": []
+    },
+    {
+      "id": "nav_search",
+      "name": "Search",
+      "url": "/search/",
+      "icon": "search",
+      "enabled": true,
+      "order": 4,
+      "children": []
+    }
+  ]
+}
