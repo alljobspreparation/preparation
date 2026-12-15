@@ -1,5 +1,5 @@
 {
-  "pageId": "PAGE-C292CFC5",
+  "pageId": "PAGE-A6EE962E",
   "slug": "terms",
   "title": "Terms & Conditions",
   "bodyHtml": "<p>Official Terms & Conditions page for All Jobs Preparation.</p>",
@@ -9,6 +9,6 @@
   "showNavbar": true,
   "showFooter": true,
   "publishStatus": "PUBLISHED",
-  "templateVersion": "1.0.0",
-  "contentHash": "05f6dce88bf7c3f2"
+  "templateVersion": "1.0.2",
+  "contentHash": "0be14b08b98b6459"
 }
