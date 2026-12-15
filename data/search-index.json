@@ -14,22 +14,6 @@
     ]
   },
   {
-    "postId": "PAGE-07D380EB",
-    "title": "About Us",
-    "description": "About Us information and official policies.",
-    "url": "https://alljobspreparation.github.io/preparation/pages/about/",
-    "category": "Page",
-    "tags": [
-      "Page"
-    ],
-    "featuredImageUrl": "",
-    "searchKeywords": [
-      "About Us",
-      "about",
-      "page"
-    ]
-  },
-  {
     "postId": "PAGE-A5D75024",
     "title": "Contact",
     "description": "Contact information and official policies.",
@@ -90,6 +74,22 @@
     "searchKeywords": [
       "Terms & Conditions",
       "terms",
+      "page"
+    ]
+  },
+  {
+    "postId": "PAGE-07D380EB",
+    "title": "About Us",
+    "description": "About Us information and official policies.",
+    "url": "https://alljobspreparation.github.io/preparation/pages/about/",
+    "category": "Page",
+    "tags": [
+      "Page"
+    ],
+    "featuredImageUrl": "",
+    "searchKeywords": [
+      "About Us",
+      "about",
       "page"
     ]
   }

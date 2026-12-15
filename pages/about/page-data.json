@@ -6,9 +6,9 @@
   "seoTitle": "About Us",
   "seoDescription": "About Us information and official policies.",
   "canonicalUrl": "https://alljobspreparation.github.io/preparation/pages/about/",
-  "showNavbar": true,
-  "showFooter": true,
+  "showNavbar": false,
+  "showFooter": false,
   "publishStatus": "PUBLISHED",
   "templateVersion": "1.0.0",
-  "contentHash": "8ba25dead5d7afeb"
+  "contentHash": "cf13a519ecd78650"
 }
