@@ -16,16 +16,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://alljobspreparation.github.io/preparation/pages/terms/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://alljobspreparation.github.io/preparation/pages/about/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://alljobspreparation.github.io/preparation/pages/contact/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
@@ -37,6 +27,16 @@
   </url>
   <url>
     <loc>https://alljobspreparation.github.io/preparation/pages/privacy-policy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://alljobspreparation.github.io/preparation/pages/terms/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://alljobspreparation.github.io/preparation/pages/about/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
   </url>
