@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alljobspreparation.github.io/preparation/sitemap.xml
