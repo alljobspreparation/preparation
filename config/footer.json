@@ -1,0 +1,57 @@
+{
+  "version": "1.0.0",
+  "sections": [
+    {
+      "id": "sec_explore",
+      "title": "Explore",
+      "order": 0,
+      "links": [
+        {
+          "id": "f_home",
+          "text": "Home",
+          "url": "/"
+        },
+        {
+          "id": "f_search",
+          "text": "Search Site",
+          "url": "/search/"
+        },
+        {
+          "id": "f_about",
+          "text": "About Us",
+          "url": "/pages/about/"
+        },
+        {
+          "id": "f_contact",
+          "text": "Contact",
+          "url": "/pages/contact/"
+        }
+      ]
+    },
+    {
+      "id": "sec_legal",
+      "title": "Policies",
+      "order": 1,
+      "links": [
+        {
+          "id": "f_privacy",
+          "text": "Privacy Policy",
+          "url": "/pages/privacy-policy/"
+        },
+        {
+          "id": "f_disclaimer",
+          "text": "Disclaimer",
+          "url": "/pages/disclaimer/"
+        },
+        {
+          "id": "f_terms",
+          "text": "Terms & Conditions",
+          "url": "/pages/terms/"
+        }
+      ]
+    }
+  ],
+  "socialLinks": [],
+  "customHtml": "",
+  "copyrightText": "© 2026 Static Website. Powered by GitHub Pages."
+}
