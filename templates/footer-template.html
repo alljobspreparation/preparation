@@ -1,17 +1,51 @@
-<footer class="site-footer">
-  <div class="footer-grid">
-    <div>
-  <h4>Explore</h4>
-  <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px;"><li><a href="https://alljobspreparation.github.io/preparation/">Home</a></li><li><a href="https://alljobspreparation.github.io/preparation/search/">Search Site</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/about/">About Us</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/contact/">Contact</a></li></ul>
-</div>
-<div>
-  <h4>Policies</h4>
-  <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px;"><li><a href="https://alljobspreparation.github.io/preparation/pages/privacy-policy/">Privacy Policy</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/disclaimer/">Disclaimer</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/terms/">Terms &amp; Conditions</a></li></ul>
-</div>
+<style>
+  .cms-site-footer { margin-top:40px; border-top:1px solid #243830; background:#0e1512; color:#e7f0ec; padding:32px 20px; }
+  .cms-footer-tagline { max-width:1160px; margin:0 auto 18px; color:#9fb4aa; font-size:0.92rem; }
+  .cms-footer-grid { max-width:1160px; margin:0 auto; display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:22px; }
+  .cms-footer-heading { margin:0 0 10px; font-size:0.95rem; font-weight:700; color:#e7f0ec; list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; }
+  .cms-footer-sec > summary::-webkit-details-marker { display:none; }
+  .cms-footer-arrow { display:none; font-size:0.8rem; color:#9fb4aa; }
+  .cms-footer-list { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:7px; font-size:0.9rem; }
+  .cms-footer-list a { color:#9fb4aa; text-decoration:none; }
+  .cms-footer-list a:hover { color:#10b981; text-decoration:underline; }
+  .cms-footer-bottom { max-width:1160px; margin:20px auto 0; padding-top:18px; border-top:1px solid #243830; font-size:0.85rem; color:#9fb4aa; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+  .cms-footer-socials { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .cms-footer-social { padding:4px 10px; border-radius:999px; border:1px solid #243830; color:#e7f0ec; font-size:0.8rem; text-decoration:none; }
+  .cms-footer-social:hover { border-color:#10b981; color:#10b981; }
+  .cms-footer-top { color:#10b981; font-weight:600; text-decoration:none; font-size:0.82rem; }
+  @media (max-width: 960px) {
+  .cms-footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .cms-footer-grid { grid-template-columns: repeat(1, minmax(0, 1fr)); text-align:left; }
+  .cms-footer-bottom { flex-direction:column; align-items:flex-start; text-align:left; }
+  .cms-footer-arrow { display:inline-block !important; }
+}
+</style>
+<footer class="cms-site-footer">
+  
+  <div class="cms-footer-grid">
+    <details class="cms-footer-sec" open>
+  <summary class="cms-footer-heading">Explore <span class="cms-footer-arrow">&#9662;</span></summary>
+  <ul class="cms-footer-list"><li><a href="https://alljobspreparation.github.io/preparation/">Home</a></li><li><a href="https://alljobspreparation.github.io/preparation/search/">Search Site</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/about/">About Us</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/contact/">Contact</a></li></ul>
+</details>
+<details class="cms-footer-sec" open>
+  <summary class="cms-footer-heading">Policies <span class="cms-footer-arrow">&#9662;</span></summary>
+  <ul class="cms-footer-list"><li><a href="https://alljobspreparation.github.io/preparation/pages/privacy-policy/">Privacy Policy</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/disclaimer/">Disclaimer</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/terms/">Terms &amp; Conditions</a></li></ul>
+</details>
     
   </div>
-  <div class="footer-bottom">
+  <div class="cms-footer-bottom">
     <span>© 2026 Static Website. Powered by GitHub Pages.</span>
-    <span><a href="https://whatsapp.com/channel/0029VbEHQCYEQIakwNs2793R" target="_blank" rel="noopener noreferrer">WhatsApp Channel</a> · <a href="https://mattiullahkhan.github.io/alljobspreparation/" target="_blank" rel="noopener noreferrer">AJP App Download</a> · <a href="tiktok.com/@alljobspreparation" target="_blank" rel="noopener noreferrer">Tiktok</a></span>
+    <div class="cms-footer-socials"><a class="cms-footer-social" href="https://whatsapp.com/channel/0029VbEHQCYEQIakwNs2793R" target="_blank" rel="noopener noreferrer">WhatsApp Channel</a><a class="cms-footer-social" href="https://mattiullahkhan.github.io/alljobspreparation/" target="_blank" rel="noopener noreferrer">AJP App Download</a><a class="cms-footer-social" href="tiktok.com/@alljobspreparation" target="_blank" rel="noopener noreferrer">Tiktok</a> <a class="cms-footer-top" href="#top">&#8593; Top</a></div>
   </div>
 </footer>
+<script>
+  (function(){
+    if (window.innerWidth <= 640) {
+      document.querySelectorAll('details.cms-footer-sec').forEach(function(d, idx){
+        if (idx > 0) d.removeAttribute('open');
+      });
+    }
+  })();
+</script>
