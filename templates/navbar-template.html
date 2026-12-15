@@ -13,8 +13,18 @@
   .cms-dropdown a { display:block; padding:7px 10px; border-radius:6px; color:#f3f4f6; font-size:0.9rem; }
   .cms-dropdown a:hover { background:rgba(255,255,255,0.06); color:#22c55e; text-decoration:none; }
   .cms-desktop-actions { display:flex; align-items:center; gap:10px; }
+  .cms-nav-search-form { display:flex; align-items:center; gap:0; background:rgba(255,255,255,0.06); border:1px solid #1f2937; border-radius:999px; padding:2px 3px 2px 12px; min-width:190px; max-width:270px; }
+  .cms-nav-search-input { flex:1; min-width:0; border:0; background:transparent; color:#f3f4f6; font-size:0.86rem; outline:none; padding:5px 6px 5px 0; }
+  .cms-nav-search-input::placeholder { color:#9ca3af; }
+  .cms-nav-search-submit { width:30px; height:30px; border-radius:999px; border:0; background:#22c55e; color:#04130c; display:inline-flex; align-items:center; justify-content:center; cursor:pointer; flex-shrink:0; }
   .cms-mobile-bar { display:none; min-height:62px; padding:8px 14px; align-items:center; justify-content:space-between; gap:10px; }
   .cms-mobile-left, .cms-mobile-right { display:flex; align-items:center; gap:10px; }
+  .cms-mobile-search-bar { display:none; padding:8px 14px 12px; border-top:1px solid #1f2937; background:#0b0f14; gap:8px; align-items:center; }
+  .cms-mobile-search-bar.open { display:flex; }
+  .cms-drawer-search-form { display:flex; align-items:center; gap:6px; margin:4px 16px 10px; padding:4px 5px 4px 12px; border-radius:999px; border:1px solid #1f2937; background:rgba(255,255,255,0.05); }
+  .cms-drawer-search-input { flex:1; min-width:0; border:0; background:transparent; color:#f3f4f6; font-size:0.88rem; outline:none; padding:6px 0; }
+  .cms-drawer-search-input::placeholder { color:#9ca3af; }
+  .cms-drawer-search-btn { width:34px; height:34px; border-radius:999px; border:0; background:#22c55e; color:#04130c; display:inline-flex; align-items:center; justify-content:center; cursor:pointer; flex-shrink:0; }
   .cms-burger-btn { width:40px; height:40px; border-radius:999px; border:1px solid #1f2937; background:rgba(255,255,255,0.08); color:#f3f4f6; display:inline-flex; align-items:center; justify-content:center; cursor:pointer; }
   .cms-icon-circle { width:38px; height:38px; border-radius:999px; border:0; background:transparent; color:#f3f4f6; display:inline-flex; align-items:center; justify-content:center; cursor:pointer; text-decoration:none !important; }
   .cms-icon-circle:hover { background:rgba(255,255,255,0.08); }
@@ -54,7 +64,10 @@
 <li class="cms-nav-item"><a href="https://whatsapp.com" style="color:#22c55e;">WhatsApp Channel</a></li>
 <li class="cms-nav-item"><a href="https://alljobspreparation.github.io/preparation/pages/contact/" style="color:#3b82f6;">Download App</a></li></ul>
     <div class="cms-desktop-actions">
-      <a class="cms-icon-circle" href="https://alljobspreparation.github.io/preparation/search/" aria-label="Search Website"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
+      <form class="cms-nav-search-form" action="https://alljobspreparation.github.io/preparation/search/" method="get" role="search">
+  <input type="search" name="q" class="cms-nav-search-input" placeholder="Search articles, MCQs..." aria-label="Search website" />
+  <button type="submit" class="cms-nav-search-submit" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#04130c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+</form>
       <button type="button" class="cms-icon-circle cms-theme-toggle" onclick="window.__cmsToggleTheme && window.__cmsToggleTheme()" aria-label="Toggle color theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
       <a class="cms-avatar-btn" href="https://alljobspreparation.github.io/preparation/" aria-label="Account / About"><span>A</span><span class="cms-online-dot"></span></a>
     </div>
@@ -65,11 +78,15 @@
       <a class="cms-brand" href="https://alljobspreparation.github.io/preparation/"><span class="cms-brand-text">All Jobs Preparation</span></a>
     </div>
     <div class="cms-mobile-right">
-      <a class="cms-icon-circle" href="https://alljobspreparation.github.io/preparation/search/" aria-label="Search Website"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
+      <button type="button" id="cms-mobile-search-toggle" class="cms-icon-circle" onclick="(function(){var b=document.getElementById('cms-mobile-search-bar');if(b){b.classList.toggle('open');var i=b.querySelector('input');if(i&&b.classList.contains('open'))i.focus();}else{window.location.href='https://alljobspreparation.github.io/preparation/search/';}})()" aria-label="Open search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
       <button type="button" class="cms-icon-circle cms-theme-toggle" onclick="window.__cmsToggleTheme && window.__cmsToggleTheme()" aria-label="Toggle color theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
       <a class="cms-avatar-btn" href="https://alljobspreparation.github.io/preparation/" aria-label="Account / About"><span>A</span><span class="cms-online-dot"></span></a>
     </div>
   </div>
+  <form id="cms-mobile-search-bar" class="cms-mobile-search-bar" action="https://alljobspreparation.github.io/preparation/search/" method="get" role="search">
+  <input type="search" name="q" class="cms-drawer-search-input" style="border:1px solid #1f2937;border-radius:999px;padding:8px 14px;background:rgba(255,255,255,0.05);" placeholder="Search articles, MCQs..." aria-label="Search website" />
+  <button type="submit" class="cms-drawer-search-btn" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#04130c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+</form>
 </header>
 <div id="cms-mobile-backdrop" class="cms-mobile-backdrop" aria-hidden="true"></div>
 <aside id="cms-mobile-drawer" class="cms-mobile-drawer" aria-label="Mobile Navigation Drawer">
@@ -77,6 +94,10 @@
     <a class="cms-brand" href="https://alljobspreparation.github.io/preparation/"><span class="cms-brand-text">All Jobs Preparation</span></a>
     <button type="button" id="cms-drawer-close" class="cms-drawer-close" aria-label="Close navigation menu">&times;</button>
   </div>
+  <form class="cms-drawer-search-form" action="https://alljobspreparation.github.io/preparation/search/" method="get" role="search">
+  <input type="search" name="q" class="cms-drawer-search-input" placeholder="Search articles, MCQs..." aria-label="Search posts and pages" />
+  <button type="submit" class="cms-drawer-search-btn" aria-label="Submit search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#04130c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+</form>
   <a class="cms-drawer-row" href="https://alljobspreparation.github.io/preparation/">
   <span class="cms-drawer-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>
   <span class="cms-drawer-label" style="color:#f3f4f6;">Home</span>
@@ -137,5 +158,14 @@
       document.documentElement.setAttribute('data-theme', cur);
       try { localStorage.setItem('cms_site_theme', cur); } catch(e){}
     };
+    document.querySelectorAll('.cms-nav-search-form, .cms-mobile-search-bar, .cms-drawer-search-form').forEach(function(form){
+      form.addEventListener('submit', function(e){
+        var inp = form.querySelector('input[name="q"]');
+        var q = inp ? inp.value.trim() : '';
+        var base = form.getAttribute('action') || 'https://alljobspreparation.github.io/preparation/search/';
+        e.preventDefault();
+        window.location.href = q ? (base + (base.indexOf('?') === -1 ? '?' : '&') + 'q=' + encodeURIComponent(q)) : base;
+      });
+    });
   })();
 </script>

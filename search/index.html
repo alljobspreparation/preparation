@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- CMS-META: templateVersion=1.0.3; contentHash=0f4deba55c623ef8 -->
+  <!-- CMS-META: templateVersion=1.0.0; contentHash=889c215cc45404e0 -->
   <title>Search — All Jobs Preparation</title>
   <meta name="description" content="Search articles, categories, tags, and pages on All Jobs Preparation." />
   <meta name="robots" content="noindex, follow" />
@@ -64,8 +64,18 @@
   .cms-dropdown a { display:block; padding:7px 10px; border-radius:6px; color:#f3f4f6; font-size:0.9rem; }
   .cms-dropdown a:hover { background:rgba(255,255,255,0.06); color:#22c55e; text-decoration:none; }
   .cms-desktop-actions { display:flex; align-items:center; gap:10px; }
+  .cms-nav-search-form { display:flex; align-items:center; gap:0; background:rgba(255,255,255,0.06); border:1px solid #1f2937; border-radius:999px; padding:2px 3px 2px 12px; min-width:190px; max-width:270px; }
+  .cms-nav-search-input { flex:1; min-width:0; border:0; background:transparent; color:#f3f4f6; font-size:0.86rem; outline:none; padding:5px 6px 5px 0; }
+  .cms-nav-search-input::placeholder { color:#9ca3af; }
+  .cms-nav-search-submit { width:30px; height:30px; border-radius:999px; border:0; background:#22c55e; color:#04130c; display:inline-flex; align-items:center; justify-content:center; cursor:pointer; flex-shrink:0; }
   .cms-mobile-bar { display:none; min-height:62px; padding:8px 14px; align-items:center; justify-content:space-between; gap:10px; }
   .cms-mobile-left, .cms-mobile-right { display:flex; align-items:center; gap:10px; }
+  .cms-mobile-search-bar { display:none; padding:8px 14px 12px; border-top:1px solid #1f2937; background:#0b0f14; gap:8px; align-items:center; }
+  .cms-mobile-search-bar.open { display:flex; }
+  .cms-drawer-search-form { display:flex; align-items:center; gap:6px; margin:4px 16px 10px; padding:4px 5px 4px 12px; border-radius:999px; border:1px solid #1f2937; background:rgba(255,255,255,0.05); }
+  .cms-drawer-search-input { flex:1; min-width:0; border:0; background:transparent; color:#f3f4f6; font-size:0.88rem; outline:none; padding:6px 0; }
+  .cms-drawer-search-input::placeholder { color:#9ca3af; }
+  .cms-drawer-search-btn { width:34px; height:34px; border-radius:999px; border:0; background:#22c55e; color:#04130c; display:inline-flex; align-items:center; justify-content:center; cursor:pointer; flex-shrink:0; }
   .cms-burger-btn { width:40px; height:40px; border-radius:999px; border:1px solid #1f2937; background:rgba(255,255,255,0.08); color:#f3f4f6; display:inline-flex; align-items:center; justify-content:center; cursor:pointer; }
   .cms-icon-circle { width:38px; height:38px; border-radius:999px; border:0; background:transparent; color:#f3f4f6; display:inline-flex; align-items:center; justify-content:center; cursor:pointer; text-decoration:none !important; }
   .cms-icon-circle:hover { background:rgba(255,255,255,0.08); }
@@ -105,7 +115,10 @@
 <li class="cms-nav-item"><a href="https://whatsapp.com" style="color:#22c55e;">WhatsApp Channel</a></li>
 <li class="cms-nav-item"><a href="https://alljobspreparation.github.io/preparation/pages/contact/" style="color:#3b82f6;">Download App</a></li></ul>
     <div class="cms-desktop-actions">
-      <a class="cms-icon-circle" href="https://alljobspreparation.github.io/preparation/search/" aria-label="Search Website"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
+      <form class="cms-nav-search-form" action="https://alljobspreparation.github.io/preparation/search/" method="get" role="search">
+  <input type="search" name="q" class="cms-nav-search-input" placeholder="Search articles, MCQs..." aria-label="Search website" />
+  <button type="submit" class="cms-nav-search-submit" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#04130c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+</form>
       <button type="button" class="cms-icon-circle cms-theme-toggle" onclick="window.__cmsToggleTheme && window.__cmsToggleTheme()" aria-label="Toggle color theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
       <a class="cms-avatar-btn" href="https://alljobspreparation.github.io/preparation/" aria-label="Account / About"><span>A</span><span class="cms-online-dot"></span></a>
     </div>
@@ -116,11 +129,15 @@
       <a class="cms-brand" href="https://alljobspreparation.github.io/preparation/"><span class="cms-brand-text">All Jobs Preparation</span></a>
     </div>
     <div class="cms-mobile-right">
-      <a class="cms-icon-circle" href="https://alljobspreparation.github.io/preparation/search/" aria-label="Search Website"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
+      <button type="button" id="cms-mobile-search-toggle" class="cms-icon-circle" onclick="(function(){var b=document.getElementById('cms-mobile-search-bar');if(b){b.classList.toggle('open');var i=b.querySelector('input');if(i&&b.classList.contains('open'))i.focus();}else{window.location.href='https://alljobspreparation.github.io/preparation/search/';}})()" aria-label="Open search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
       <button type="button" class="cms-icon-circle cms-theme-toggle" onclick="window.__cmsToggleTheme && window.__cmsToggleTheme()" aria-label="Toggle color theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
       <a class="cms-avatar-btn" href="https://alljobspreparation.github.io/preparation/" aria-label="Account / About"><span>A</span><span class="cms-online-dot"></span></a>
     </div>
   </div>
+  <form id="cms-mobile-search-bar" class="cms-mobile-search-bar" action="https://alljobspreparation.github.io/preparation/search/" method="get" role="search">
+  <input type="search" name="q" class="cms-drawer-search-input" style="border:1px solid #1f2937;border-radius:999px;padding:8px 14px;background:rgba(255,255,255,0.05);" placeholder="Search articles, MCQs..." aria-label="Search website" />
+  <button type="submit" class="cms-drawer-search-btn" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#04130c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+</form>
 </header>
 <div id="cms-mobile-backdrop" class="cms-mobile-backdrop" aria-hidden="true"></div>
 <aside id="cms-mobile-drawer" class="cms-mobile-drawer" aria-label="Mobile Navigation Drawer">
@@ -128,6 +145,10 @@
     <a class="cms-brand" href="https://alljobspreparation.github.io/preparation/"><span class="cms-brand-text">All Jobs Preparation</span></a>
     <button type="button" id="cms-drawer-close" class="cms-drawer-close" aria-label="Close navigation menu">&times;</button>
   </div>
+  <form class="cms-drawer-search-form" action="https://alljobspreparation.github.io/preparation/search/" method="get" role="search">
+  <input type="search" name="q" class="cms-drawer-search-input" placeholder="Search articles, MCQs..." aria-label="Search posts and pages" />
+  <button type="submit" class="cms-drawer-search-btn" aria-label="Submit search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#04130c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+</form>
   <a class="cms-drawer-row" href="https://alljobspreparation.github.io/preparation/">
   <span class="cms-drawer-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>
   <span class="cms-drawer-label" style="color:#f3f4f6;">Home</span>
@@ -188,6 +209,15 @@
       document.documentElement.setAttribute('data-theme', cur);
       try { localStorage.setItem('cms_site_theme', cur); } catch(e){}
     };
+    document.querySelectorAll('.cms-nav-search-form, .cms-mobile-search-bar, .cms-drawer-search-form').forEach(function(form){
+      form.addEventListener('submit', function(e){
+        var inp = form.querySelector('input[name="q"]');
+        var q = inp ? inp.value.trim() : '';
+        var base = form.getAttribute('action') || 'https://alljobspreparation.github.io/preparation/search/';
+        e.preventDefault();
+        window.location.href = q ? (base + (base.indexOf('?') === -1 ? '?' : '&') + 'q=' + encodeURIComponent(q)) : base;
+      });
+    });
   })();
 </script>
   <div class="layout">
@@ -195,43 +225,67 @@
       <article class="card">
         <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="https://alljobspreparation.github.io/preparation/">Home</a> &rsaquo; <span>Search</span></nav>
         <h1>Search Website</h1>
-        <div class="meta-line">Instant Static Search Index</div>
+        <div class="meta-line">Responsive Instant Static Search</div>
         
-        <div class="post-body"><p>Search all published articles, study guides, tags, and site pages.</p>
-<form class="search-form" action="https://alljobspreparation.github.io/preparation/search/" method="get" style="margin-bottom:14px;">
-  <input id="site-search-page-input" name="q" class="search-input" type="search" value="" placeholder="Search posts &amp; pages..." aria-label="Search website" />
+        <div class="post-body"><style>
+  .layout { max-width: 1060px !important; grid-template-columns: 1fr !important; }
+  .layout > aside { display: none !important; }
+  .cms-sr-form { display:flex; gap:10px; align-items:center; margin:12px 0 14px; }
+  .cms-sr-form .search-input { min-height:46px; font-size:1rem; }
+  .cms-sr-form .search-btn { min-height:46px; padding:0 22px; white-space:nowrap; }
+  .cms-sr-chips { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+  .cms-sr-chip { padding:7px 14px; border-radius:999px; border:1px solid var(--border); background:rgba(255,255,255,0.04); color:var(--text); font-size:0.83rem; font-weight:600; cursor:pointer; }
+  .cms-sr-chip.active, .cms-sr-chip:hover { background:var(--accent); color:#04130c; border-color:var(--accent); }
+  .cms-search-grid { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:14px; margin-top:12px; }
+  .cms-sr-thumb { width:100%; height:150px; object-fit:cover; border-radius:8px; margin-bottom:8px; }
+  @media (max-width: 740px) {
+    .cms-search-grid { grid-template-columns: 1fr; }
+    .layout { padding: 0 10px !important; }
+    .card { padding: 14px !important; }
+  }
+  @media (max-width: 480px) {
+    .cms-sr-form { flex-direction: column; align-items: stretch; }
+    .cms-sr-form .search-btn { width: 100%; }
+  }
+  
+</style>
+<p>Search all published articles, MCQs, categories, tags, and site pages.</p>
+<form class="cms-sr-form" action="https://alljobspreparation.github.io/preparation/search/" method="get" role="search">
+  <input id="site-search-page-input" name="q" class="search-input" type="search" value="" placeholder="Search posts, MCQs &amp; pages..." aria-label="Search website" />
   <button type="submit" class="search-btn">Search</button>
 </form>
+<div id="site-search-chips" class="cms-sr-chips"><button type="button" class="cms-sr-chip active" data-filter="all">All (6)</button><button type="button" class="cms-sr-chip" data-filter="type:post">Posts (1)</button><button type="button" class="cms-sr-chip" data-filter="type:page">Pages (5)</button><button type="button" class="cms-sr-chip" data-filter="cat:general">General</button></div>
 <div id="site-search-status" class="search-result-meta" style="margin-bottom:12px;">Showing 6 indexed items</div>
-<div id="site-search-page-results" class="search-results"><article class="search-result-card">
+<div id="site-search-page-results" class="cms-search-grid"><article class="search-result-card cms-sr-item" data-type="post" data-cat="general">
+  
   <div class="search-result-meta">POST • General • 2026-12-15</div>
   <h3 style="margin:4px 0;"><a href="https://alljobspreparation.github.io/preparation/posts/download-ajp-app-government-jobs-preparation-copy-661/">Download AJP App for PPSC, FPSC &amp; Government Jobs Preparation in Pakistan</a></h3>
-  <div class="search-result-meta">https://alljobspreparation.github.io/preparation/posts/download-ajp-app-government-jobs-preparation-copy-661/</div>
+  <div class="search-result-meta" style="word-break:break-all;">https://alljobspreparation.github.io/preparation/posts/download-ajp-app-government-jobs-preparation-copy-661/</div>
   <p style="margin:6px 0 0;">Download AJP App – All Jobs Preparation Pakistan | PPSC, FPSC &amp; Government Jobs MCQs Are you preparing for government jobs in Pakistan? Looking for an easy an</p>
-</article><article class="search-result-card">
+</article><article class="search-result-card cms-sr-item" data-type="page" data-cat="page">
   <div class="search-result-meta">PAGE</div>
   <h3 style="margin:4px 0;"><a href="https://alljobspreparation.github.io/preparation/pages/about/">About Us</a></h3>
-  <div class="search-result-meta">https://alljobspreparation.github.io/preparation/pages/about/</div>
+  <div class="search-result-meta" style="word-break:break-all;">https://alljobspreparation.github.io/preparation/pages/about/</div>
   <p style="margin:6px 0 0;">About Us information and official policies.</p>
-</article><article class="search-result-card">
+</article><article class="search-result-card cms-sr-item" data-type="page" data-cat="page">
   <div class="search-result-meta">PAGE</div>
   <h3 style="margin:4px 0;"><a href="https://alljobspreparation.github.io/preparation/pages/contact/">Contact</a></h3>
-  <div class="search-result-meta">https://alljobspreparation.github.io/preparation/pages/contact/</div>
+  <div class="search-result-meta" style="word-break:break-all;">https://alljobspreparation.github.io/preparation/pages/contact/</div>
   <p style="margin:6px 0 0;">Contact information and official policies.</p>
-</article><article class="search-result-card">
+</article><article class="search-result-card cms-sr-item" data-type="page" data-cat="page">
   <div class="search-result-meta">PAGE</div>
   <h3 style="margin:4px 0;"><a href="https://alljobspreparation.github.io/preparation/pages/disclaimer/">Disclaimer</a></h3>
-  <div class="search-result-meta">https://alljobspreparation.github.io/preparation/pages/disclaimer/</div>
+  <div class="search-result-meta" style="word-break:break-all;">https://alljobspreparation.github.io/preparation/pages/disclaimer/</div>
   <p style="margin:6px 0 0;">Disclaimer information and official policies.</p>
-</article><article class="search-result-card">
+</article><article class="search-result-card cms-sr-item" data-type="page" data-cat="page">
   <div class="search-result-meta">PAGE</div>
   <h3 style="margin:4px 0;"><a href="https://alljobspreparation.github.io/preparation/pages/privacy-policy/">Privacy Policy</a></h3>
-  <div class="search-result-meta">https://alljobspreparation.github.io/preparation/pages/privacy-policy/</div>
+  <div class="search-result-meta" style="word-break:break-all;">https://alljobspreparation.github.io/preparation/pages/privacy-policy/</div>
   <p style="margin:6px 0 0;">Privacy Policy information and official policies.</p>
-</article><article class="search-result-card">
+</article><article class="search-result-card cms-sr-item" data-type="page" data-cat="page">
   <div class="search-result-meta">PAGE</div>
   <h3 style="margin:4px 0;"><a href="https://alljobspreparation.github.io/preparation/pages/terms/">Terms &amp; Conditions</a></h3>
-  <div class="search-result-meta">https://alljobspreparation.github.io/preparation/pages/terms/</div>
+  <div class="search-result-meta" style="word-break:break-all;">https://alljobspreparation.github.io/preparation/pages/terms/</div>
   <p style="margin:6px 0 0;">Terms &amp; Conditions information and official policies.</p>
 </article></div>
 <script>
@@ -239,11 +293,21 @@
     var input = document.getElementById('site-search-page-input');
     var status = document.getElementById('site-search-status');
     var resultsEl = document.getElementById('site-search-page-results');
+    var chipsEl = document.getElementById('site-search-chips');
     if (!input || !resultsEl) return;
     var indexCache = null;
+    var activeFilter = 'all';
+    function esc(s) {
+      return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
     function render(items, rawQuery) {
       var q = (rawQuery || '').trim().toLowerCase();
-      var matches = !q ? items : items.filter(function(it) {
+      var matches = items.filter(function(it) {
+        var isPage = (it.category || '').toLowerCase() === 'page';
+        if (activeFilter === 'type:post' && isPage) return false;
+        if (activeFilter === 'type:page' && !isPage) return false;
+        if (activeFilter.indexOf('cat:') === 0 && (it.category || '').toLowerCase() !== activeFilter.slice(4)) return false;
+        if (!q) return true;
         return (it.title + ' ' + it.description + ' ' + it.category + ' ' + (it.tags || []).join(' ') + ' ' + (it.searchKeywords || []).join(' ')).toLowerCase().indexOf(q) !== -1;
       });
       if (status) {
@@ -254,11 +318,13 @@
         return;
       }
       resultsEl.innerHTML = matches.map(function(m) {
+        var img = m.featuredImageUrl ? '<img class="cms-sr-thumb" src="' + esc(m.featuredImageUrl) + '" alt="' + esc(m.title) + '" loading="lazy" />' : '';
         return '<article class="search-result-card">' +
-          '<div class="search-result-meta">' + (m.category || 'Post') + '</div>' +
-          '<h3 style="margin:4px 0;"><a href="' + m.url + '">' + m.title + '</a></h3>' +
-          '<div class="search-result-meta">' + m.url + '</div>' +
-          '<p style="margin:6px 0 0;">' + (m.description || '') + '</p>' +
+          img +
+          '<div class="search-result-meta">' + esc(m.category || 'Post') + '</div>' +
+          '<h3 style="margin:4px 0;"><a href="' + esc(m.url) + '">' + esc(m.title) + '</a></h3>' +
+          '<div class="search-result-meta" style="word-break:break-all;">' + esc(m.url) + '</div>' +
+          '<p style="margin:6px 0 0;">' + esc(m.description || '') + '</p>' +
         '</article>';
       }).join('');
     }
@@ -269,9 +335,19 @@
         .then(function(d) { indexCache = d; render(d, q); })
         .catch(function() {});
     }
+    if (chipsEl) {
+      chipsEl.addEventListener('click', function(e) {
+        var btn = e.target.closest('.cms-sr-chip');
+        if (!btn) return;
+        activeFilter = btn.getAttribute('data-filter') || 'all';
+        chipsEl.querySelectorAll('.cms-sr-chip').forEach(function(b){ b.classList.toggle('active', b === btn); });
+        loadAndRender(input.value);
+      });
+    }
     var params = new URLSearchParams(window.location.search);
     var urlQ = params.get('q') || '';
-    if (urlQ) { input.value = urlQ; loadAndRender(urlQ); }
+    if (urlQ) { input.value = urlQ; }
+    loadAndRender(input.value);
     input.addEventListener('input', function() { loadAndRender(input.value); });
   })();
 </script></div>
