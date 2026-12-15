@@ -50,5 +50,19 @@
         "item": "https://alljobspreparation.github.io/preparation/posts/download-ajp-app-for-ppsc-fpsc-government-jobs-preparation-in-pakistan/"
       }
     ]
+  },
+  "faqSchema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is covered in Download AJP App for PPSC, FPSC & Government Jobs Preparation in Pakistan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Download AJP App – All Jobs Preparation Pakistan | PPSC, FPSC & Government Jobs MCQs | Preparing for government jobs in Pakistan"
+        }
+      }
+    ]
   }
 }
