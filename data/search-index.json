@@ -77,22 +77,6 @@
     ]
   },
   {
-    "postId": "PAGE-CB364A4A",
-    "title": "About Us",
-    "description": "About Us information and official policies.",
-    "url": "https://alljobspreparation.github.io/preparation/pages/about/",
-    "category": "Page",
-    "tags": [
-      "Page"
-    ],
-    "featuredImageUrl": "",
-    "searchKeywords": [
-      "About Us",
-      "about",
-      "page"
-    ]
-  },
-  {
     "postId": "PAGE-6557A496",
     "title": "Contact Us – All Jobs Preparation Pakistan",
     "description": "Contact All Jobs Preparation Pakistan for support, feedback, and inquiries. Connect with us on TikTok, WhatsApp, and our official website for government job preparation updates.",
@@ -105,6 +89,22 @@
     "searchKeywords": [
       "Contact Us – All Jobs Preparation Pakistan",
       "contact",
+      "page"
+    ]
+  },
+  {
+    "postId": "PAGE-CB364A4A",
+    "title": "About Us | All Jobs Preparation Pakistan – AJP",
+    "description": "Learn about All Jobs Preparation Pakistan (AJP), an educational platform offering MCQs, study materials, and test preparation resources for PPSC, FPSC, ASF, Police, and government jobs in Pakistan.",
+    "url": "https://alljobspreparation.github.io/preparation/pages/about/",
+    "category": "Page",
+    "tags": [
+      "Page"
+    ],
+    "featuredImageUrl": "",
+    "searchKeywords": [
+      "About Us | All Jobs Preparation Pakistan – AJP",
+      "about",
       "page"
     ]
   }
