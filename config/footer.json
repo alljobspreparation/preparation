@@ -66,5 +66,27 @@
     }
   ],
   "customHtml": "",
-  "copyrightText": "© 2026 Static Website. Powered by GitHub Pages."
+  "copyrightText": "© 2026 Static Website. Powered by GitHub Pages.",
+  "brandTagline": "",
+  "style": {
+    "backgroundColor": "#0e1512",
+    "textColor": "#e7f0ec",
+    "mutedTextColor": "#9fb4aa",
+    "accentColor": "#10b981",
+    "borderColor": "#243830",
+    "paddingVerticalPx": 32,
+    "paddingHorizontalPx": 20,
+    "showSocialIcons": true,
+    "showBackToTop": true,
+    "compactBottomBar": true
+  },
+  "responsive": {
+    "desktopColumns": 4,
+    "tabletColumns": 2,
+    "mobileColumns": 1,
+    "mobileAccordion": true,
+    "centerOnMobile": false,
+    "tabletBreakpointPx": 960,
+    "mobileBreakpointPx": 640
+  }
 }
