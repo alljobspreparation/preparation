@@ -29,22 +29,6 @@
     ]
   },
   {
-    "postId": "PAGE-76933FB2",
-    "title": "Privacy Policy",
-    "description": "Privacy Policy information and official policies.",
-    "url": "https://alljobspreparation.github.io/preparation/pages/privacy-policy/",
-    "category": "Page",
-    "tags": [
-      "Page"
-    ],
-    "featuredImageUrl": "",
-    "searchKeywords": [
-      "Privacy Policy",
-      "privacy-policy",
-      "page"
-    ]
-  },
-  {
     "postId": "PAGE-A6EE962E",
     "title": "Terms & Conditions",
     "description": "Terms & Conditions information and official policies.",
@@ -105,6 +89,22 @@
     "searchKeywords": [
       "Disclaimer – All Jobs Preparation Pakistan",
       "disclaimer",
+      "page"
+    ]
+  },
+  {
+    "postId": "PAGE-76933FB2",
+    "title": "Privacy Policy – All Jobs Preparation Pakistan",
+    "description": "Read the Privacy Policy of All Jobs Preparation Pakistan. Learn how we handle cookies, Google AdSense advertisements, user information, third-party services, and data privacy.",
+    "url": "https://alljobspreparation.github.io/preparation/pages/privacy-policy/",
+    "category": "Page",
+    "tags": [
+      "Page"
+    ],
+    "featuredImageUrl": "",
+    "searchKeywords": [
+      "Privacy Policy – All Jobs Preparation Pakistan",
+      "privacy-policy",
       "page"
     ]
   }
