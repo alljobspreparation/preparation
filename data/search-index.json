@@ -29,22 +29,6 @@
     ]
   },
   {
-    "postId": "PAGE-A6EE962E",
-    "title": "Terms & Conditions",
-    "description": "Terms & Conditions information and official policies.",
-    "url": "https://alljobspreparation.github.io/preparation/pages/terms/",
-    "category": "Page",
-    "tags": [
-      "Page"
-    ],
-    "featuredImageUrl": "",
-    "searchKeywords": [
-      "Terms & Conditions",
-      "terms",
-      "page"
-    ]
-  },
-  {
     "postId": "PAGE-6557A496",
     "title": "Contact Us – All Jobs Preparation Pakistan",
     "description": "Contact All Jobs Preparation Pakistan for support, feedback, and inquiries. Connect with us on TikTok, WhatsApp, and our official website for government job preparation updates.",
@@ -105,6 +89,22 @@
     "searchKeywords": [
       "Privacy Policy – All Jobs Preparation Pakistan",
       "privacy-policy",
+      "page"
+    ]
+  },
+  {
+    "postId": "PAGE-A6EE962E",
+    "title": "Terms and Conditions – All Jobs Preparation",
+    "description": "Read the Terms and Conditions of All Jobs Preparation (AJP), covering website usage, educational content, intellectual property, advertisements, user responsibilities, and policies for our exam preparation platform in Pakistan.",
+    "url": "https://alljobspreparation.github.io/preparation/pages/terms/",
+    "category": "Page",
+    "tags": [
+      "Page"
+    ],
+    "featuredImageUrl": "",
+    "searchKeywords": [
+      "Terms and Conditions – All Jobs Preparation",
+      "terms",
       "page"
     ]
   }
