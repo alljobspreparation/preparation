@@ -1,6 +1,6 @@
 [
   {
-    "imageId": "IMG-7584981F",
+    "imageId": "IMG-A0C3D5C6",
     "imageName": "all-jobs-preparation-posts.webp",
     "imagePath": "assets/images/all-jobs-preparation-posts.webp",
     "imageUrl": "https://alljobspreparation.github.io/preparation/assets/images/all-jobs-preparation-posts.webp",
@@ -8,12 +8,12 @@
     "sizeBytes": 50918,
     "width": 0,
     "height": 0,
-    "altText": "All Jobs Preparation Posts",
-    "contentHash": "f1162f56989a7f56714d113526353fcba024f3749325b81c91a52353119797a6",
+    "altText": "all jobs preparation posts",
+    "contentHash": "a0c3d5c6857c24031d6bd0bdb2e2ad2b99d187fa",
     "associatedPosts": []
   },
   {
-    "imageId": "IMG-CDF4F837",
+    "imageId": "IMG-4A842F1F",
     "imageName": "download-ajp-app-for-ppsc-fpsc-preparation.jpg",
     "imagePath": "assets/images/download-ajp-app-for-ppsc-fpsc-preparation.jpg",
     "imageUrl": "https://alljobspreparation.github.io/preparation/assets/images/download-ajp-app-for-ppsc-fpsc-preparation.jpg",
@@ -21,8 +21,8 @@
     "sizeBytes": 79638,
     "width": 0,
     "height": 0,
-    "altText": "Download AJP App for PPSC FPSC Preparation",
-    "contentHash": "17f1a40931f5627a7821bc031c12b27e544ecbe20cd88bc8dc372482aaacd79b",
+    "altText": "download ajp app for ppsc fpsc preparation",
+    "contentHash": "4a842f1f27db1f9acf4fba84fb6d6ce986187f9d",
     "associatedPosts": []
   }
 ]
