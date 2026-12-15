@@ -6,7 +6,7 @@
   "canonicalUrl": "https://alljobspreparation.github.io/preparation/posts/download-ajp-app-for-ppsc-fpsc-government-jobs-preparation-in-pakistan/",
   "ogTitle": "Download AJP App for PPSC, FPSC & Government Jobs Preparation in Pakistan (Copy)",
   "ogDescription": "Download AJP App – All Jobs Preparation Pakistan | PPSC, FPSC & Government Jobs MCQs Are you preparing for government jobs in Pakistan? Looking for an easy an",
-  "ogImage": "",
+  "ogImage": "https://alljobspreparation.github.io/preparation/assets/images/all-jobs-preparation-posts.webp",
   "twitterCard": "summary_large_image",
   "twitterTitle": "Download AJP App for PPSC, FPSC & Government Jobs Preparation in Pakistan (Copy)",
   "twitterDescription": "Download AJP App – All Jobs Preparation Pakistan | PPSC, FPSC & Government Jobs MCQs Are you preparing for government jobs in Pakistan? Looking for an easy an",
@@ -23,7 +23,9 @@
       "name": "Admin"
     },
     "mainEntityOfPage": "https://alljobspreparation.github.io/preparation/posts/download-ajp-app-for-ppsc-fpsc-government-jobs-preparation-in-pakistan/",
-    "image": []
+    "image": [
+      "https://alljobspreparation.github.io/preparation/assets/images/all-jobs-preparation-posts.webp"
+    ]
   },
   "breadcrumbSchema": {
     "@context": "https://schema.org",
