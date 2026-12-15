@@ -51,7 +51,20 @@
       ]
     }
   ],
-  "socialLinks": [],
+  "socialLinks": [
+    {
+      "platform": "WhatsApp Channel",
+      "url": "https://whatsapp.com/channel/0029VbEHQCYEQIakwNs2793R"
+    },
+    {
+      "platform": "AJP App Download",
+      "url": "https://mattiullahkhan.github.io/alljobspreparation/"
+    },
+    {
+      "platform": "Tiktok",
+      "url": "tiktok.com/@alljobspreparation"
+    }
+  ],
   "customHtml": "",
   "copyrightText": "© 2026 Static Website. Powered by GitHub Pages."
 }
