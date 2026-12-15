@@ -14,22 +14,6 @@
     ]
   },
   {
-    "postId": "PAGE-A5D75024",
-    "title": "Contact",
-    "description": "Contact information and official policies.",
-    "url": "https://alljobspreparation.github.io/preparation/pages/contact/",
-    "category": "Page",
-    "tags": [
-      "Page"
-    ],
-    "featuredImageUrl": "",
-    "searchKeywords": [
-      "Contact",
-      "contact",
-      "page"
-    ]
-  },
-  {
     "postId": "PAGE-3BF99384",
     "title": "Disclaimer",
     "description": "Disclaimer information and official policies.",
@@ -90,6 +74,22 @@
     "searchKeywords": [
       "About Us",
       "about",
+      "page"
+    ]
+  },
+  {
+    "postId": "PAGE-A5D75024",
+    "title": "Contact",
+    "description": "Contact information and official policies.",
+    "url": "https://alljobspreparation.github.io/preparation/pages/contact/",
+    "category": "Page",
+    "tags": [
+      "Page"
+    ],
+    "featuredImageUrl": "",
+    "searchKeywords": [
+      "Contact",
+      "contact",
       "page"
     ]
   }

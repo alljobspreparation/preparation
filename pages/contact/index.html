@@ -3,25 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- CMS-META: templateVersion=1.0.0; contentHash=c7f69f3b021b3261 -->
+  <!-- CMS-META: templateVersion=1.0.2; contentHash=77fb5534ed97a1aa -->
   <title>Contact</title>
   <meta name="description" content="Contact information and official policies." />
   <link rel="canonical" href="https://alljobspreparation.github.io/preparation/pages/contact/" />
   <style>
     :root { --bg: #0b1310; --card: #121e19; --text: #e7f0ec; --muted: #9fb4aa; --accent: #10b981; --border: #243830; }
+    html[data-theme="light"] { --bg: #f6f8f7; --card: #ffffff; --text: #111827; --muted: #4b5563; --accent: #059669; --border: #d1d5db; }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; transition: background .2s ease, color .2s ease; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    .site-header { border-bottom: 1px solid var(--border); background: var(--card); position: sticky; top: 0; z-index: 20; }
-    .nav-wrap { max-width: 1140px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
-    .brand { font-weight: 700; font-size: 1.15rem; color: var(--text); }
-    .nav-links { display: flex; flex-wrap: wrap; gap: 16px; list-style: none; margin: 0; padding: 0; }
-    .nav-item { position: relative; }
-    .dropdown { display: none; position: absolute; left: 0; top: 100%; background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 8px; min-width: 180px; list-style: none; }
-    .nav-item:hover .dropdown { display: block; }
     .layout { max-width: 1140px; margin: 24px auto; padding: 0 20px; display: grid; grid-template-columns: 1fr 310px; gap: 24px; }
-    @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+    @media (max-width: 860px) { .layout { grid-template-columns: 1fr; padding: 0 12px; margin: 16px auto; } }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
     .breadcrumbs { font-size: 0.85rem; color: var(--muted); margin-bottom: 12px; }
     .featured-img { width: 100%; max-height: 380px; object-fit: cover; border-radius: 10px; margin: 12px 0; }
@@ -30,36 +24,175 @@
     .post-body table { width: 100%; border-collapse: collapse; margin: 16px 0; }
     .post-body th, .post-body td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
     .post-body blockquote { border-left: 4px solid var(--accent); margin: 16px 0; padding: 8px 16px; background: rgba(16,185,129,0.08); }
-    .post-body pre, .post-body code { background: #070d0b; border-radius: 6px; padding: 2px 6px; font-family: monospace; }
+    .post-body pre, .post-body code { background: #070d0b; color: #e7f0ec; border-radius: 6px; padding: 2px 6px; font-family: monospace; }
     .post-body pre { padding: 12px; overflow-x: auto; }
     .video-embed { position: relative; padding-bottom: 56.25%; height: 0; margin: 16px 0; }
     .video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 10px; }
     .share-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border); }
     .share-btn { padding: 8px 14px; border-radius: 8px; background: rgba(16,185,129,0.14); font-size: 0.9rem; }
     .related-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; margin-top: 16px; }
-    .search-input { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
-    .search-results { margin-top: 10px; display: flex; flex-direction: column; gap: 8px; }
-    .site-footer { margin-top: 40px; border-top: 1px solid var(--border); background: var(--card); padding: 28px 20px; }
-    .footer-grid { max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; }
-    .footer-bottom { max-width: 1140px; margin: 20px auto 0; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+    .search-form { display: flex; gap: 8px; }
+    .search-input { flex: 1; width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
+    .search-btn { padding: 10px 14px; border-radius: 8px; border: 0; background: var(--accent); color: #002117; font-weight: 700; cursor: pointer; }
+    .search-results { margin-top: 12px; display: flex; flex-direction: column; gap: 10px; }
+    .search-result-card { display: block; padding: 12px; border: 1px solid var(--border); border-radius: 10px; background: rgba(255,255,255,0.02); }
+    .search-result-meta { font-size: 0.78rem; color: var(--muted); }
   </style>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('cms_site_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e){}
+    })();
+  </script>
 </head>
-<body>
-  <header class="site-header">
-  <nav class="nav-wrap" aria-label="Main Navigation">
-    <a class="brand" href="/">All Jobs Preparation</a>
-    <ul class="nav-links">
-      <li class="nav-item"><a href="/">Home</a></li>
-<li class="nav-item"><a href="/posts/">Articles</a></li>
-<li class="nav-item"><a href="/pages/about/">About</a></li>
-<li class="nav-item"><a href="/pages/contact/">Contact</a></li>
-    </ul>
+<body id="top">
+  <style>
+  .cms-site-header { position:sticky;top:0;z-index:50; background:#0b0f14; border-bottom:1px solid #1f2937; color:#f3f4f6; width:100%; }
+  .cms-nav-desktop { max-width:1160px; margin:0 auto; min-height:62px; padding:8px 20px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+  .cms-brand { display:inline-flex; align-items:center; gap:8px; font-weight:800; font-size:1.15rem; color:#f3f4f6; text-decoration:none !important; white-space:nowrap; }
+  .cms-logo-img { height:32px; width:auto; border-radius:6px; object-fit:contain; }
+  .cms-brand-accent { color:#22c55e; }
+  .cms-desktop-links { flex:1; display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:18px; list-style:none; margin:0; padding:0; font-size:15px; }
+  .cms-nav-item { position:relative; }
+  .cms-nav-item > a { color:#f3f4f6; font-weight:500; text-decoration:none; padding:6px 4px; display:inline-block; }
+  .cms-nav-item > a:hover { color:#22c55e; }
+  .cms-dropdown { display:none; position:absolute; left:0; top:100%; min-width:190px; background:#11161d; border:1px solid #1f2937; border-radius:10px; padding:8px; list-style:none; margin:0; box-shadow:0 12px 28px rgba(0,0,0,0.45); z-index:60; }
+  .cms-nav-item:hover .cms-dropdown { display:block; }
+  .cms-dropdown a { display:block; padding:7px 10px; border-radius:6px; color:#f3f4f6; font-size:0.9rem; }
+  .cms-dropdown a:hover { background:rgba(255,255,255,0.06); color:#22c55e; text-decoration:none; }
+  .cms-desktop-actions { display:flex; align-items:center; gap:10px; }
+  .cms-mobile-bar { display:none; min-height:62px; padding:8px 14px; align-items:center; justify-content:space-between; gap:10px; }
+  .cms-mobile-left, .cms-mobile-right { display:flex; align-items:center; gap:10px; }
+  .cms-burger-btn { width:40px; height:40px; border-radius:999px; border:1px solid #1f2937; background:rgba(255,255,255,0.08); color:#f3f4f6; display:inline-flex; align-items:center; justify-content:center; cursor:pointer; }
+  .cms-icon-circle { width:38px; height:38px; border-radius:999px; border:0; background:transparent; color:#f3f4f6; display:inline-flex; align-items:center; justify-content:center; cursor:pointer; text-decoration:none !important; }
+  .cms-icon-circle:hover { background:rgba(255,255,255,0.08); }
+  .cms-avatar-btn { position:relative; width:36px; height:36px; border-radius:999px; border:1.5px solid #1f2937; background:#1f2937; color:#f3f4f6; display:inline-flex; align-items:center; justify-content:center; font-weight:700; font-size:0.85rem; overflow:visible; text-decoration:none !important; }
+  .cms-avatar-btn img { width:100%; height:100%; border-radius:999px; object-fit:cover; }
+  .cms-online-dot { position:absolute; right:-1px; bottom:-1px; width:10px; height:10px; border-radius:999px; background:#22c55e; border:2px solid #0b0f14; }
+  .cms-mobile-backdrop { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.68); backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px); z-index:90; }
+  .cms-mobile-backdrop.open { display:block; }
+  .cms-mobile-drawer { position:fixed; top:0; left:0; bottom:0; width:78%;max-width:340px; background:#11161d; border-right:1px solid #1f2937; color:#f3f4f6; z-index:100; transform:translateX(-105%); transition:transform .24s ease; overflow-y:auto; padding:12px 0 24px; }
+  .cms-mobile-drawer.open { transform:translateX(0); }
+  .cms-drawer-top { display:flex; align-items:center; justify-content:space-between; padding:4px 16px 12px; }
+  .cms-drawer-close { width:34px; height:34px; border-radius:999px; border:1px solid #1f2937; background:rgba(255,255,255,0.06); color:#f3f4f6; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; }
+  .cms-drawer-group { padding:12px 18px 6px; font-size:0.74rem; letter-spacing:0.08em; font-weight:700; color:#9ca3af; text-transform:uppercase; }
+  .cms-drawer-divider { height:1px; background:#1f2937; margin:8px 16px; }
+  .cms-drawer-row { display:flex; align-items:center; gap:14px; padding:11px 18px; color:#f3f4f6; font-size:15px; font-weight:500; text-decoration:none !important; cursor:pointer; list-style:none; }
+  .cms-drawer-row:hover { background:rgba(255,255,255,0.05); }
+  .cms-drawer-ico { display:inline-flex; align-items:center; justify-content:center; width:22px; flex-shrink:0; }
+  .cms-drawer-label { flex:1; }
+  .cms-drawer-chev { display:inline-flex; align-items:center; opacity:0.75; }
+  .cms-drawer-details > summary::-webkit-details-marker { display:none; }
+  .cms-drawer-sublist { padding:2px 18px 8px 54px; display:flex; flex-direction:column; gap:6px; }
+  .cms-drawer-sublink { color:#9ca3af; font-size:0.88rem; padding:4px 0; text-decoration:none; }
+  .cms-drawer-sublink:hover { color:#22c55e; }
+  @media (max-width: 860px) {
+  .cms-nav-desktop { display: none !important; }
+  .cms-mobile-bar { display: flex !important; }
+}
+</style>
+<header class="cms-site-header">
+  <nav class="cms-nav-desktop" aria-label="Main Navigation">
+    <a class="cms-brand" href="https://alljobspreparation.github.io/preparation/"><span class="cms-brand-text">All Jobs Preparation</span></a>
+    <ul class="cms-desktop-links"><li class="cms-nav-item"><a href="https://alljobspreparation.github.io/preparation/">Home</a></li>
+<li class="cms-nav-item"><a href="https://alljobspreparation.github.io/preparation/posts/" style="color:#22c55e;">Posts</a></li>
+<li class="cms-nav-item"><a href="https://alljobspreparation.github.io/preparation/search/">Search</a></li>
+<li class="cms-nav-item"><a href="https://alljobspreparation.github.io/preparation/pages/contact/" style="color:#22c55e;">Contact Us</a></li>
+<li class="cms-nav-item"><a href="https://alljobspreparation.github.io/preparation/pages/about/">About</a></li>
+<li class="cms-nav-item"><a href="https://whatsapp.com" style="color:#22c55e;">WhatsApp Channel</a></li>
+<li class="cms-nav-item"><a href="https://alljobspreparation.github.io/preparation/pages/contact/" style="color:#3b82f6;">Download App</a></li></ul>
+    <div class="cms-desktop-actions">
+      <a class="cms-icon-circle" href="https://alljobspreparation.github.io/preparation/search/" aria-label="Search Website"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
+      <button type="button" class="cms-icon-circle cms-theme-toggle" onclick="window.__cmsToggleTheme && window.__cmsToggleTheme()" aria-label="Toggle color theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
+      <a class="cms-avatar-btn" href="https://alljobspreparation.github.io/preparation/" aria-label="Account / About"><span>A</span><span class="cms-online-dot"></span></a>
+    </div>
   </nav>
+  <div class="cms-mobile-bar">
+    <div class="cms-mobile-left">
+      <button type="button" id="cms-burger-open" class="cms-burger-btn" aria-label="Open navigation menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <a class="cms-brand" href="https://alljobspreparation.github.io/preparation/"><span class="cms-brand-text">All Jobs Preparation</span></a>
+    </div>
+    <div class="cms-mobile-right">
+      <a class="cms-icon-circle" href="https://alljobspreparation.github.io/preparation/search/" aria-label="Search Website"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
+      <button type="button" class="cms-icon-circle cms-theme-toggle" onclick="window.__cmsToggleTheme && window.__cmsToggleTheme()" aria-label="Toggle color theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3f4f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
+      <a class="cms-avatar-btn" href="https://alljobspreparation.github.io/preparation/" aria-label="Account / About"><span>A</span><span class="cms-online-dot"></span></a>
+    </div>
+  </div>
 </header>
+<div id="cms-mobile-backdrop" class="cms-mobile-backdrop" aria-hidden="true"></div>
+<aside id="cms-mobile-drawer" class="cms-mobile-drawer" aria-label="Mobile Navigation Drawer">
+  <div class="cms-drawer-top">
+    <a class="cms-brand" href="https://alljobspreparation.github.io/preparation/"><span class="cms-brand-text">All Jobs Preparation</span></a>
+    <button type="button" id="cms-drawer-close" class="cms-drawer-close" aria-label="Close navigation menu">&times;</button>
+  </div>
+  <a class="cms-drawer-row" href="https://alljobspreparation.github.io/preparation/">
+  <span class="cms-drawer-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>
+  <span class="cms-drawer-label" style="color:#f3f4f6;">Home</span>
+  
+</a>
+<a class="cms-drawer-row" href="https://alljobspreparation.github.io/preparation/posts/">
+  <span class="cms-drawer-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg></span>
+  <span class="cms-drawer-label" style="color:#f3f4f6;">Posts</span>
+  
+</a>
+<div class="cms-drawer-divider"></div>
+<div class="cms-drawer-group">EXPLORE</div>
+<a class="cms-drawer-row" href="https://alljobspreparation.github.io/preparation/search/">
+  <span class="cms-drawer-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+  <span class="cms-drawer-label" style="color:#f3f4f6;">Search</span>
+  
+</a>
+<a class="cms-drawer-row" href="https://alljobspreparation.github.io/preparation/pages/contact/">
+  <span class="cms-drawer-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></span>
+  <span class="cms-drawer-label" style="color:#f3f4f6;">Contact Us</span>
+  
+</a>
+<a class="cms-drawer-row" href="https://alljobspreparation.github.io/preparation/pages/about/">
+  <span class="cms-drawer-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></span>
+  <span class="cms-drawer-label" style="color:#f3f4f6;">About</span>
+  
+</a>
+<div class="cms-drawer-divider"></div>
+<a class="cms-drawer-row" href="https://whatsapp.com">
+  <span class="cms-drawer-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg></span>
+  <span class="cms-drawer-label" style="color:#22c55e;">WhatsApp Channel</span>
+  
+</a>
+<a class="cms-drawer-row" href="https://alljobspreparation.github.io/preparation/pages/contact/">
+  <span class="cms-drawer-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+  <span class="cms-drawer-label" style="color:#3b82f6;">Download App</span>
+  
+</a>
+
+</aside>
+<script>
+  (function(){
+    var openBtn = document.getElementById('cms-burger-open');
+    var closeBtn = document.getElementById('cms-drawer-close');
+    var drawer = document.getElementById('cms-mobile-drawer');
+    var backdrop = document.getElementById('cms-mobile-backdrop');
+    function setOpen(v) {
+      if (!drawer || !backdrop) return;
+      drawer.classList.toggle('open', v);
+      backdrop.classList.toggle('open', v);
+    }
+    if (openBtn) openBtn.addEventListener('click', function(){ setOpen(true); });
+    if (closeBtn) closeBtn.addEventListener('click', function(){ setOpen(false); });
+    if (backdrop) backdrop.addEventListener('click', function(){ setOpen(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') setOpen(false); });
+    window.__cmsToggleTheme = function() {
+      var cur = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', cur);
+      try { localStorage.setItem('cms_site_theme', cur); } catch(e){}
+    };
+  })();
+</script>
   <div class="layout">
     <main>
       <article class="card">
-        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <span>Contact</span></nav>
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="https://alljobspreparation.github.io/preparation/">Home</a> &rsaquo; <span>Contact</span></nav>
         <h1>Contact</h1>
         <div class="meta-line">Page • Updated 2026-12-15</div>
         
@@ -71,50 +204,93 @@
     <aside>
       <div class="card">
         <h3>Search Site</h3>
-        <input id="cms-search-box" class="search-input" type="search" placeholder="Search articles, tags..." aria-label="Search site" />
+        <form class="search-form" action="https://alljobspreparation.github.io/preparation/search/" method="get">
+          <input id="cms-search-box" name="q" class="search-input" type="search" placeholder="Search articles, pages, tags..." aria-label="Search site" />
+          <button type="submit" class="search-btn">Go</button>
+        </form>
         <div id="cms-search-results" class="search-results"></div>
       </div>
     </aside>
   </div>
-  <footer class="site-footer">
-  <div class="footer-grid">
-    <div>
-  <h4>Explore</h4>
-  <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px;"><li><a href="/">Home</a></li><li><a href="/pages/about/">About Us</a></li><li><a href="/pages/contact/">Contact</a></li></ul>
-</div>
-<div>
-  <h4>Policies</h4>
-  <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px;"><li><a href="/pages/privacy-policy/">Privacy Policy</a></li><li><a href="/pages/disclaimer/">Disclaimer</a></li><li><a href="/pages/terms/">Terms &amp; Conditions</a></li></ul>
-</div>
+  <style>
+  .cms-site-footer { margin-top:40px; border-top:1px solid #243830; background:#0e1512; color:#e7f0ec; padding:32px 20px; }
+  .cms-footer-tagline { max-width:1160px; margin:0 auto 18px; color:#9fb4aa; font-size:0.92rem; }
+  .cms-footer-grid { max-width:1160px; margin:0 auto; display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:22px; }
+  .cms-footer-heading { margin:0 0 10px; font-size:0.95rem; font-weight:700; color:#e7f0ec; list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; }
+  .cms-footer-sec > summary::-webkit-details-marker { display:none; }
+  .cms-footer-arrow { display:none; font-size:0.8rem; color:#9fb4aa; }
+  .cms-footer-list { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:7px; font-size:0.9rem; }
+  .cms-footer-list a { color:#9fb4aa; text-decoration:none; }
+  .cms-footer-list a:hover { color:#10b981; text-decoration:underline; }
+  .cms-footer-bottom { max-width:1160px; margin:20px auto 0; padding-top:18px; border-top:1px solid #243830; font-size:0.85rem; color:#9fb4aa; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+  .cms-footer-socials { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .cms-footer-social { padding:4px 10px; border-radius:999px; border:1px solid #243830; color:#e7f0ec; font-size:0.8rem; text-decoration:none; }
+  .cms-footer-social:hover { border-color:#10b981; color:#10b981; }
+  .cms-footer-top { color:#10b981; font-weight:600; text-decoration:none; font-size:0.82rem; }
+  @media (max-width: 960px) {
+  .cms-footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .cms-footer-grid { grid-template-columns: repeat(1, minmax(0, 1fr)); text-align:left; }
+  .cms-footer-bottom { flex-direction:column; align-items:flex-start; text-align:left; }
+  .cms-footer-arrow { display:inline-block !important; }
+}
+</style>
+<footer class="cms-site-footer">
+  
+  <div class="cms-footer-grid">
+    <details class="cms-footer-sec" open>
+  <summary class="cms-footer-heading">Explore <span class="cms-footer-arrow">&#9662;</span></summary>
+  <ul class="cms-footer-list"><li><a href="https://alljobspreparation.github.io/preparation/">Home</a></li><li><a href="https://alljobspreparation.github.io/preparation/search/">Search Site</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/about/">About Us</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/contact/">Contact</a></li></ul>
+</details>
+<details class="cms-footer-sec" open>
+  <summary class="cms-footer-heading">Policies <span class="cms-footer-arrow">&#9662;</span></summary>
+  <ul class="cms-footer-list"><li><a href="https://alljobspreparation.github.io/preparation/pages/privacy-policy/">Privacy Policy</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/disclaimer/">Disclaimer</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/terms/">Terms &amp; Conditions</a></li></ul>
+</details>
     
   </div>
-  <div class="footer-bottom">
+  <div class="cms-footer-bottom">
     <span>© 2026 Static Website. Powered by GitHub Pages.</span>
-    <span><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></span>
+    <div class="cms-footer-socials"><a class="cms-footer-social" href="https://whatsapp.com/channel/0029VbEHQCYEQIakwNs2793R" target="_blank" rel="noopener noreferrer">WhatsApp Channel</a><a class="cms-footer-social" href="https://mattiullahkhan.github.io/alljobspreparation/" target="_blank" rel="noopener noreferrer">AJP App Download</a><a class="cms-footer-social" href="tiktok.com/@alljobspreparation" target="_blank" rel="noopener noreferrer">Tiktok</a> <a class="cms-footer-top" href="#top">&#8593; Top</a></div>
   </div>
 </footer>
+<script>
+  (function(){
+    if (window.innerWidth <= 640) {
+      document.querySelectorAll('details.cms-footer-sec').forEach(function(d, idx){
+        if (idx > 0) d.removeAttribute('open');
+      });
+    }
+  })();
+</script>
   <script>
     (function(){
       var box = document.getElementById('cms-search-box');
       var out = document.getElementById('cms-search-results');
-      if (!box || !out) return;
-      var indexData = null;
-      box.addEventListener('input', function() {
-        var q = box.value.trim().toLowerCase();
-        if (!q) { out.innerHTML = ''; return; }
-        var run = function(items) {
-          var hits = items.filter(function(it) {
-            return (it.title + ' ' + it.description + ' ' + it.category + ' ' + (it.tags || []).join(' ')).toLowerCase().indexOf(q) !== -1;
-          }).slice(0, 6);
-          out.innerHTML = hits.map(function(h) {
-            return '<a href="' + h.url + '">' + h.title + '</a>';
-          }).join('');
-        };
-        if (indexData) { run(indexData); }
-        else {
-          fetch('/data/search-index.json').then(function(r){ return r.json(); }).then(function(d){ indexData = d; run(d); }).catch(function(){});
-        }
-      });
+      if (box && out) {
+        var indexData = null;
+        var searchPageUrl = 'https://alljobspreparation.github.io/preparation/search/';
+        box.addEventListener('input', function() {
+          var q = box.value.trim().toLowerCase();
+          if (!q) { out.innerHTML = ''; return; }
+          var run = function(items) {
+            var hits = items.filter(function(it) {
+              return (it.title + ' ' + it.description + ' ' + it.category + ' ' + (it.tags || []).join(' ')).toLowerCase().indexOf(q) !== -1;
+            }).slice(0, 6);
+            var listHtml = hits.map(function(h) {
+              return '<a class="search-result-card" href="' + h.url + '"><strong>' + h.title + '</strong><div class="search-result-meta">' + (h.category || 'Post') + '</div></a>';
+            }).join('');
+            if (searchPageUrl) {
+              listHtml += '<a href="' + searchPageUrl + '?q=' + encodeURIComponent(box.value.trim()) + '">View all search results &rarr;</a>';
+            }
+            out.innerHTML = listHtml || '<span class="search-result-meta">No matching results.</span>';
+          };
+          if (indexData) { run(indexData); }
+          else {
+            fetch('https://alljobspreparation.github.io/preparation/data/search-index.json').then(function(r){ return r.json(); }).then(function(d){ indexData = d; run(d); }).catch(function(){});
+          }
+        });
+      }
     })();
   </script>
 </body>
