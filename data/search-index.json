@@ -29,22 +29,6 @@
     ]
   },
   {
-    "postId": "PAGE-9650F3B3",
-    "title": "Disclaimer",
-    "description": "Disclaimer information and official policies.",
-    "url": "https://alljobspreparation.github.io/preparation/pages/disclaimer/",
-    "category": "Page",
-    "tags": [
-      "Page"
-    ],
-    "featuredImageUrl": "",
-    "searchKeywords": [
-      "Disclaimer",
-      "disclaimer",
-      "page"
-    ]
-  },
-  {
     "postId": "PAGE-76933FB2",
     "title": "Privacy Policy",
     "description": "Privacy Policy information and official policies.",
@@ -105,6 +89,22 @@
     "searchKeywords": [
       "About Us | All Jobs Preparation Pakistan – AJP",
       "about",
+      "page"
+    ]
+  },
+  {
+    "postId": "PAGE-9650F3B3",
+    "title": "Disclaimer – All Jobs Preparation Pakistan",
+    "description": "Read the disclaimer for All Jobs Preparation Pakistan. Learn about educational content, job updates, MCQs, third-party links, advertisements, and our AJP App.",
+    "url": "https://alljobspreparation.github.io/preparation/pages/disclaimer/",
+    "category": "Page",
+    "tags": [
+      "Page"
+    ],
+    "featuredImageUrl": "",
+    "searchKeywords": [
+      "Disclaimer – All Jobs Preparation Pakistan",
+      "disclaimer",
       "page"
     ]
   }
