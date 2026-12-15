@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- CMS-META: templateVersion=1.0.0; contentHash=889c215cc45404e0 -->
+  <title>Search — Master CMS Site</title>
+  <meta name="description" content="Search articles, categories, tags, and pages on Master CMS Site." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://alljobspreparation.github.io/preparation/search/" />
+  <style>
+    :root { --bg: #0b1310; --card: #121e19; --text: #e7f0ec; --muted: #9fb4aa; --accent: #10b981; --border: #243830; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .site-header { border-bottom: 1px solid var(--border); background: var(--card); position: sticky; top: 0; z-index: 20; }
+    .nav-wrap { max-width: 1140px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { font-weight: 700; font-size: 1.15rem; color: var(--text); }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 16px; list-style: none; margin: 0; padding: 0; }
+    .nav-item { position: relative; }
+    .dropdown { display: none; position: absolute; left: 0; top: 100%; background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 8px; min-width: 180px; list-style: none; }
+    .nav-item:hover .dropdown { display: block; }
+    .layout { max-width: 1140px; margin: 24px auto; padding: 0 20px; display: grid; grid-template-columns: 1fr 310px; gap: 24px; }
+    @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
+    .breadcrumbs { font-size: 0.85rem; color: var(--muted); margin-bottom: 12px; }
+    .featured-img { width: 100%; max-height: 380px; object-fit: cover; border-radius: 10px; margin: 12px 0; }
+    .meta-line { font-size: 0.88rem; color: var(--muted); margin-bottom: 16px; }
+    .post-body img { max-width: 100%; height: auto; border-radius: 8px; }
+    .post-body table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    .post-body th, .post-body td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+    .post-body blockquote { border-left: 4px solid var(--accent); margin: 16px 0; padding: 8px 16px; background: rgba(16,185,129,0.08); }
+    .post-body pre, .post-body code { background: #070d0b; border-radius: 6px; padding: 2px 6px; font-family: monospace; }
+    .post-body pre { padding: 12px; overflow-x: auto; }
+    .video-embed { position: relative; padding-bottom: 56.25%; height: 0; margin: 16px 0; }
+    .video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 10px; }
+    .share-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border); }
+    .share-btn { padding: 8px 14px; border-radius: 8px; background: rgba(16,185,129,0.14); font-size: 0.9rem; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; margin-top: 16px; }
+    .search-form { display: flex; gap: 8px; }
+    .search-input { flex: 1; width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
+    .search-btn { padding: 10px 14px; border-radius: 8px; border: 0; background: var(--accent); color: #002117; font-weight: 700; cursor: pointer; }
+    .search-results { margin-top: 12px; display: flex; flex-direction: column; gap: 10px; }
+    .search-result-card { display: block; padding: 12px; border: 1px solid var(--border); border-radius: 10px; background: rgba(255,255,255,0.02); }
+    .search-result-meta { font-size: 0.78rem; color: var(--muted); }
+    .site-footer { margin-top: 40px; border-top: 1px solid var(--border); background: var(--card); padding: 28px 20px; }
+    .footer-grid { max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; }
+    .footer-bottom { max-width: 1140px; margin: 20px auto 0; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+  <nav class="nav-wrap" aria-label="Main Navigation">
+    <a class="brand" href="https://alljobspreparation.github.io/preparation/">Master CMS Site</a>
+    <ul class="nav-links">
+      <li class="nav-item"><a href="https://alljobspreparation.github.io/preparation/">Home</a></li>
+<li class="nav-item"><a href="https://alljobspreparation.github.io/preparation/posts/">Articles</a></li>
+<li class="nav-item"><a href="https://alljobspreparation.github.io/preparation/pages/about/">About</a></li>
+<li class="nav-item"><a href="https://alljobspreparation.github.io/preparation/pages/contact/">Contact</a></li>
+<li class="nav-item"><a href="https://alljobspreparation.github.io/preparation/search/">Search</a></li>
+    </ul>
+  </nav>
+</header>
+  <div class="layout">
+    <main>
+      <article class="card">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="https://alljobspreparation.github.io/preparation/">Home</a> &rsaquo; <span>Search</span></nav>
+        <h1>Search Website</h1>
+        <div class="meta-line">Instant Static Search Index</div>
+        
+        <div class="post-body"><p>Search all published articles, study guides, tags, and site pages.</p>
+<form class="search-form" action="https://alljobspreparation.github.io/preparation/search/" method="get" style="margin-bottom:14px;">
+  <input id="site-search-page-input" name="q" class="search-input" type="search" value="" placeholder="Search posts &amp; pages..." aria-label="Search website" />
+  <button type="submit" class="search-btn">Search</button>
+</form>
+<div id="site-search-status" class="search-result-meta" style="margin-bottom:12px;">Showing 6 indexed items</div>
+<div id="site-search-page-results" class="search-results"><article class="search-result-card">
+  <div class="search-result-meta">POST • General • 2026-12-15</div>
+  <h3 style="margin:4px 0;"><a href="https://alljobspreparation.github.io/preparation/posts/download-ajp-app-government-jobs-preparation-copy-661/">Download AJP App for PPSC, FPSC &amp; Government Jobs Preparation in Pakistan (Copy)</a></h3>
+  <div class="search-result-meta">https://alljobspreparation.github.io/preparation/posts/download-ajp-app-government-jobs-preparation-copy-661/</div>
+  <p style="margin:6px 0 0;">Download AJP App – All Jobs Preparation Pakistan | PPSC, FPSC &amp; Government Jobs MCQs Are you preparing for government jobs in Pakistan? Looking for an easy an</p>
+</article><article class="search-result-card">
+  <div class="search-result-meta">PAGE</div>
+  <h3 style="margin:4px 0;"><a href="https://alljobspreparation.github.io/preparation/pages/about/">About Us</a></h3>
+  <div class="search-result-meta">https://alljobspreparation.github.io/preparation/pages/about/</div>
+  <p style="margin:6px 0 0;">About Us information and official policies.</p>
+</article><article class="search-result-card">
+  <div class="search-result-meta">PAGE</div>
+  <h3 style="margin:4px 0;"><a href="https://alljobspreparation.github.io/preparation/pages/contact/">Contact</a></h3>
+  <div class="search-result-meta">https://alljobspreparation.github.io/preparation/pages/contact/</div>
+  <p style="margin:6px 0 0;">Contact information and official policies.</p>
+</article><article class="search-result-card">
+  <div class="search-result-meta">PAGE</div>
+  <h3 style="margin:4px 0;"><a href="https://alljobspreparation.github.io/preparation/pages/disclaimer/">Disclaimer</a></h3>
+  <div class="search-result-meta">https://alljobspreparation.github.io/preparation/pages/disclaimer/</div>
+  <p style="margin:6px 0 0;">Disclaimer information and official policies.</p>
+</article><article class="search-result-card">
+  <div class="search-result-meta">PAGE</div>
+  <h3 style="margin:4px 0;"><a href="https://alljobspreparation.github.io/preparation/pages/privacy-policy/">Privacy Policy</a></h3>
+  <div class="search-result-meta">https://alljobspreparation.github.io/preparation/pages/privacy-policy/</div>
+  <p style="margin:6px 0 0;">Privacy Policy information and official policies.</p>
+</article><article class="search-result-card">
+  <div class="search-result-meta">PAGE</div>
+  <h3 style="margin:4px 0;"><a href="https://alljobspreparation.github.io/preparation/pages/terms/">Terms &amp; Conditions</a></h3>
+  <div class="search-result-meta">https://alljobspreparation.github.io/preparation/pages/terms/</div>
+  <p style="margin:6px 0 0;">Terms &amp; Conditions information and official policies.</p>
+</article></div>
+<script>
+  (function() {
+    var input = document.getElementById('site-search-page-input');
+    var status = document.getElementById('site-search-status');
+    var resultsEl = document.getElementById('site-search-page-results');
+    if (!input || !resultsEl) return;
+    var indexCache = null;
+    function render(items, rawQuery) {
+      var q = (rawQuery || '').trim().toLowerCase();
+      var matches = !q ? items : items.filter(function(it) {
+        return (it.title + ' ' + it.description + ' ' + it.category + ' ' + (it.tags || []).join(' ') + ' ' + (it.searchKeywords || []).join(' ')).toLowerCase().indexOf(q) !== -1;
+      });
+      if (status) {
+        status.textContent = q ? (matches.length + ' result(s) for "' + rawQuery.trim() + '"') : ('Showing ' + matches.length + ' indexed items');
+      }
+      if (!matches.length) {
+        resultsEl.innerHTML = '<p class="search-result-meta">No matching posts or pages found.</p>';
+        return;
+      }
+      resultsEl.innerHTML = matches.map(function(m) {
+        return '<article class="search-result-card">' +
+          '<div class="search-result-meta">' + (m.category || 'Post') + '</div>' +
+          '<h3 style="margin:4px 0;"><a href="' + m.url + '">' + m.title + '</a></h3>' +
+          '<div class="search-result-meta">' + m.url + '</div>' +
+          '<p style="margin:6px 0 0;">' + (m.description || '') + '</p>' +
+        '</article>';
+      }).join('');
+    }
+    function loadAndRender(q) {
+      if (indexCache) { render(indexCache, q); return; }
+      fetch('https://alljobspreparation.github.io/preparation/data/search-index.json')
+        .then(function(r) { return r.json(); })
+        .then(function(d) { indexCache = d; render(d, q); })
+        .catch(function() {});
+    }
+    var params = new URLSearchParams(window.location.search);
+    var urlQ = params.get('q') || '';
+    if (urlQ) { input.value = urlQ; loadAndRender(urlQ); }
+    input.addEventListener('input', function() { loadAndRender(input.value); });
+  })();
+</script></div>
+        
+      </article>
+      
+    </main>
+    <aside>
+      <div class="card">
+        <h3>Search Site</h3>
+        <form class="search-form" action="https://alljobspreparation.github.io/preparation/search/" method="get">
+          <input id="cms-search-box" name="q" class="search-input" type="search" placeholder="Search articles, pages, tags..." aria-label="Search site" />
+          <button type="submit" class="search-btn">Go</button>
+        </form>
+        <div id="cms-search-results" class="search-results"></div>
+      </div>
+    </aside>
+  </div>
+  <footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+  <h4>Explore</h4>
+  <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px;"><li><a href="https://alljobspreparation.github.io/preparation/">Home</a></li><li><a href="https://alljobspreparation.github.io/preparation/search/">Search Site</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/about/">About Us</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/contact/">Contact</a></li></ul>
+</div>
+<div>
+  <h4>Policies</h4>
+  <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px;"><li><a href="https://alljobspreparation.github.io/preparation/pages/privacy-policy/">Privacy Policy</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/disclaimer/">Disclaimer</a></li><li><a href="https://alljobspreparation.github.io/preparation/pages/terms/">Terms &amp; Conditions</a></li></ul>
+</div>
+    
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Static Website. Powered by GitHub Pages.</span>
+    <span><a href="https://whatsapp.com/channel/0029VbEHQCYEQIakwNs2793R" target="_blank" rel="noopener noreferrer">WhatsApp Channel</a> · <a href="https://mattiullahkhan.github.io/alljobspreparation/" target="_blank" rel="noopener noreferrer">AJP App Download</a> · <a href="tiktok.com/@alljobspreparation" target="_blank" rel="noopener noreferrer">Tiktok</a></span>
+  </div>
+</footer>
+  <script>
+    (function(){
+      var box = document.getElementById('cms-search-box');
+      var out = document.getElementById('cms-search-results');
+      if (!box || !out) return;
+      var indexData = null;
+      var searchPageUrl = 'https://alljobspreparation.github.io/preparation/search/';
+      box.addEventListener('input', function() {
+        var q = box.value.trim().toLowerCase();
+        if (!q) { out.innerHTML = ''; return; }
+        var run = function(items) {
+          var hits = items.filter(function(it) {
+            return (it.title + ' ' + it.description + ' ' + it.category + ' ' + (it.tags || []).join(' ')).toLowerCase().indexOf(q) !== -1;
+          }).slice(0, 6);
+          var listHtml = hits.map(function(h) {
+            return '<a class="search-result-card" href="' + h.url + '"><strong>' + h.title + '</strong><div class="search-result-meta">' + (h.category || 'Post') + '</div></a>';
+          }).join('');
+          if (searchPageUrl) {
+            listHtml += '<a href="' + searchPageUrl + '?q=' + encodeURIComponent(box.value.trim()) + '">View all search results &rarr;</a>';
+          }
+          out.innerHTML = listHtml || '<span class="search-result-meta">No matching results.</span>';
+        };
+        if (indexData) { run(indexData); }
+        else {
+          fetch('https://alljobspreparation.github.io/preparation/data/search-index.json').then(function(r){ return r.json(); }).then(function(d){ indexData = d; run(d); }).catch(function(){});
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
