@@ -2,7 +2,7 @@
   "post": {
     "postId": "POST-2DD7DAA6",
     "slug": "download-ajp-app-government-jobs-preparation-copy-661",
-    "title": "Download AJP App for PPSC, FPSC & Government Jobs Preparation in Pakistan (Copy)",
+    "title": "Download AJP App for PPSC, FPSC & Government Jobs Preparation in Pakistan",
     "category": "General",
     "tags": [
       "All Jobs Preparation App\nAJP App download\nPPSC preparation app Pakistan\nFPSC MCQs app\nASF test preparation app\nGovernment jobs preparation Pakistan\nPolice Constable MCQs"
@@ -14,8 +14,9 @@
     "featuredImage": "",
     "relatedPostIds": [],
     "publishStatus": "PUBLISHED",
-    "templateVersion": "1.0.1",
-    "contentHash": "24bcac9397834cdb"
+    "templateVersion": "1.0.0",
+    "contentHash": "a7f7518cacc3938c",
+    "viewCount": 0
   },
   "seo": {
     "postId": "POST-2DD7DAA6",
@@ -63,7 +64,7 @@
         {
           "@type": "ListItem",
           "position": 3.0,
-          "name": "Download AJP App for PPSC, FPSC & Government Jobs Preparation in Pakistan (Copy)",
+          "name": "Download AJP App for PPSC, FPSC & Government Jobs Preparation in Pakistan",
           "item": "https://alljobspreparation.github.io/preparation/posts/download-ajp-app-for-ppsc-fpsc-government-jobs-preparation-in-pakistan/"
         }
       ]
@@ -71,7 +72,7 @@
   },
   "search": {
     "postId": "POST-2DD7DAA6",
-    "title": "Download AJP App for PPSC, FPSC & Government Jobs Preparation in Pakistan (Copy)",
+    "title": "Download AJP App for PPSC, FPSC & Government Jobs Preparation in Pakistan",
     "description": "Download AJP App – All Jobs Preparation Pakistan | PPSC, FPSC & Government Jobs MCQs Are you preparing for government jobs in Pakistan? Looking for an easy an",
     "url": "https://alljobspreparation.github.io/preparation/posts/download-ajp-app-for-ppsc-fpsc-government-jobs-preparation-in-pakistan/",
     "category": "General",
@@ -93,6 +94,7 @@
     "tags": [
       "All Jobs Preparation App\nAJP App download\nPPSC preparation app Pakistan\nFPSC MCQs app\nASF test preparation app\nGovernment jobs preparation Pakistan\nPolice Constable MCQs"
     ],
-    "publicationDate": "2026-12-15"
+    "publicationDate": "2026-12-15",
+    "viewCount": 0
   }
 }
