@@ -8,13 +8,13 @@
   "textColor": "#04130c",
   "themeColor": "#0b1310",
   "manifestBackgroundColor": "#0b1310",
-  "appName": "Master CMS Site",
-  "appShortName": "CMS",
+  "appName": "All Jobs Preparation",
+  "appShortName": "AJP",
   "iconsFolder": "assets/icons",
   "customImageUrl": "",
   "includeSvgFavicon": true,
   "includeAppleTouchIcon": true,
   "includeWebManifest": true,
   "includeMsTile": true,
-  "generatedAtEpochMs": 1797384554971
+  "generatedAtEpochMs": 1797384630518
 }

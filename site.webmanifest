@@ -1,6 +1,6 @@
 {
-  "name": "Master CMS Site",
-  "short_name": "CMS",
+  "name": "All Jobs Preparation",
+  "short_name": "AJP",
   "start_url": "https://alljobspreparation.github.io/preparation/",
   "scope": "https://alljobspreparation.github.io/preparation/",
   "display": "standalone",
