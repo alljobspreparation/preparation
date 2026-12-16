@@ -1,0 +1,23 @@
+{
+  "name": "Master CMS Site",
+  "short_name": "CMS",
+  "start_url": "https://alljobspreparation.github.io/preparation/",
+  "scope": "https://alljobspreparation.github.io/preparation/",
+  "display": "standalone",
+  "theme_color": "#0b1310",
+  "background_color": "#0b1310",
+  "icons": [
+    {
+      "src": "https://alljobspreparation.github.io/preparation/assets/icons/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://alljobspreparation.github.io/preparation/assets/icons/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

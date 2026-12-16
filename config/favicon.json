@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "enabled": true,
+  "sourceMode": "UPLOADED",
+  "monogramText": "CMS",
+  "shape": "ROUNDED",
+  "backgroundColor": "#10b981",
+  "textColor": "#04130c",
+  "themeColor": "#0b1310",
+  "manifestBackgroundColor": "#0b1310",
+  "appName": "Master CMS Site",
+  "appShortName": "CMS",
+  "iconsFolder": "assets/icons",
+  "customImageUrl": "",
+  "includeSvgFavicon": true,
+  "includeAppleTouchIcon": true,
+  "includeWebManifest": true,
+  "includeMsTile": true,
+  "generatedAtEpochMs": 1797384554971
+}
