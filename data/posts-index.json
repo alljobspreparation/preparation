@@ -1,29 +1,5 @@
 [
   {
-    "postId": "POST-2DD7DAA6",
-    "slug": "download-ajp-app-government-jobs-preparation",
-    "title": "Download AJP App for PPSC, FPSC & Government Jobs Preparation in Pakistan",
-    "category": "General",
-    "tags": [
-      "All Jobs Preparation App Download",
-      "AJP App Download",
-      "AJP Download",
-      "AJP Matti Ullah",
-      "PPSC App",
-      "FPSC App\nAJP App download\nPPSC preparation app Pakistan\nFPSC MCQs app\nASF test preparation app\nGovernment jobs preparation Pakistan\nPolice Constable MCQs"
-    ],
-    "postDate": "2026-12-15",
-    "modifiedDate": "2026-12-15",
-    "author": "Matti Ullah Khan",
-    "bodyHtml": "",
-    "featuredImage": "https://alljobspreparation.github.io/preparation/assets/images/download-ajp-app-for-ppsc-fpsc-preparation.jpg",
-    "relatedPostIds": [],
-    "publishStatus": "PUBLISHED",
-    "templateVersion": "1.0.3",
-    "contentHash": "46fd6aff450955e5",
-    "viewCount": 0
-  },
-  {
     "postId": "POST-1031943E",
     "slug": "asf-corporal-jobs-2026-858-vacancies-eligibility-physical-test-salary",
     "title": "ASF Corporal Jobs 2026 – 858 Vacancies, Eligibility, Physical Test & Salary",
@@ -47,7 +23,31 @@
     ],
     "publishStatus": "PUBLISHED",
     "templateVersion": "1.0.3",
-    "contentHash": "",
+    "contentHash": "a53604024fbf03cc",
+    "viewCount": 0
+  },
+  {
+    "postId": "POST-2DD7DAA6",
+    "slug": "download-ajp-app-government-jobs-preparation",
+    "title": "Download AJP App for PPSC, FPSC & Government Jobs Preparation in Pakistan",
+    "category": "General",
+    "tags": [
+      "All Jobs Preparation App Download",
+      "AJP App Download",
+      "AJP Download",
+      "AJP Matti Ullah",
+      "PPSC App",
+      "FPSC App\nAJP App download\nPPSC preparation app Pakistan\nFPSC MCQs app\nASF test preparation app\nGovernment jobs preparation Pakistan\nPolice Constable MCQs"
+    ],
+    "postDate": "2026-12-15",
+    "modifiedDate": "2026-12-15",
+    "author": "Matti Ullah Khan",
+    "bodyHtml": "",
+    "featuredImage": "https://alljobspreparation.github.io/preparation/assets/images/download-ajp-app-for-ppsc-fpsc-preparation.jpg",
+    "relatedPostIds": [],
+    "publishStatus": "PUBLISHED",
+    "templateVersion": "1.0.3",
+    "contentHash": "46fd6aff450955e5",
     "viewCount": 0
   }
 ]
