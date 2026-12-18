@@ -13,19 +13,6 @@
     "associatedPosts": []
   },
   {
-    "imageId": "IMG-4A842F1F",
-    "imageName": "download-ajp-app-for-ppsc-fpsc-preparation.jpg",
-    "imagePath": "assets/images/download-ajp-app-for-ppsc-fpsc-preparation.jpg",
-    "imageUrl": "https://alljobspreparation.github.io/preparation/assets/images/download-ajp-app-for-ppsc-fpsc-preparation.jpg",
-    "imageType": "jpg",
-    "sizeBytes": 79638,
-    "width": 0,
-    "height": 0,
-    "altText": "download ajp app for ppsc fpsc preparation",
-    "contentHash": "4a842f1f27db1f9acf4fba84fb6d6ce986187f9d",
-    "associatedPosts": []
-  },
-  {
     "imageId": "IMG-8592F8A0",
     "imageName": "asf-corporal-jobs-2026.webp",
     "imagePath": "assets/images/asf-corporal-jobs-2026.webp",
@@ -39,6 +26,19 @@
     "associatedPosts": []
   },
   {
+    "imageId": "IMG-4A842F1F",
+    "imageName": "download-ajp-app-for-ppsc-fpsc-preparation.jpg",
+    "imagePath": "assets/images/download-ajp-app-for-ppsc-fpsc-preparation.jpg",
+    "imageUrl": "https://alljobspreparation.github.io/preparation/assets/images/download-ajp-app-for-ppsc-fpsc-preparation.jpg",
+    "imageType": "jpg",
+    "sizeBytes": 79638,
+    "width": 0,
+    "height": 0,
+    "altText": "download ajp app for ppsc fpsc preparation",
+    "contentHash": "4a842f1f27db1f9acf4fba84fb6d6ce986187f9d",
+    "associatedPosts": []
+  },
+  {
     "imageId": "IMG-B4148F1C",
     "imageName": "pectaa-field-force-jobs-2026.webp",
     "imagePath": "assets/images/pectaa-field-force-jobs-2026.webp",
@@ -49,6 +49,19 @@
     "height": 0,
     "altText": "pectaa field force jobs 2026",
     "contentHash": "ef1cccc67450938ab9403b2017b1194a066b43a07b381ac8b83de6977b32b61d",
+    "associatedPosts": []
+  },
+  {
+    "imageId": "IMG-9C67906D",
+    "imageName": "asf-roll-number-slips-2026.jpg",
+    "imagePath": "assets/images/asf-roll-number-slips-2026.jpg",
+    "imageUrl": "https://alljobspreparation.github.io/preparation/assets/images/asf-roll-number-slips-2026.jpg",
+    "imageType": "jpg",
+    "sizeBytes": 100000,
+    "width": 0,
+    "height": 0,
+    "altText": "ASF Roll Number Slips 2026 Uploaded – Download Physical and Medical Test Slip.",
+    "contentHash": "bd5c6cd9889951e59b201fbb7d959d9093d32a1f3c9618c0ae8f090fb61db474",
     "associatedPosts": []
   }
 ]
