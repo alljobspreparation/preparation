@@ -1,5 +1,27 @@
 [
   {
+    "postId": "POST-F778E7BE",
+    "slug": "pectaa-field-force-jobs-2026",
+    "title": "PECTAA Field Force Jobs 2026 – 30 Posts, Matric Pass, Salary Rs. 61,086",
+    "category": "General",
+    "tags": [
+      "PECTAA Field Force Jobs 2026"
+    ],
+    "postDate": "2026-12-18",
+    "modifiedDate": "2026-12-18",
+    "author": "Matti Ullah Khan",
+    "bodyHtml": "",
+    "featuredImage": "https://alljobspreparation.github.io/preparation/assets/images/pectaa-field-force-jobs-2026.webp",
+    "relatedPostIds": [
+      "POST-1031943E",
+      "POST-2DD7DAA6"
+    ],
+    "publishStatus": "PUBLISHED",
+    "templateVersion": "1.0.3",
+    "contentHash": "dddeedbdd61c61c7",
+    "viewCount": 0
+  },
+  {
     "postId": "POST-1031943E",
     "slug": "asf-corporal-jobs-2026-858-vacancies-eligibility-physical-test-salary",
     "title": "ASF Corporal Jobs 2026 – 858 Vacancies, Eligibility, Physical Test & Salary",
@@ -48,28 +70,6 @@
     "publishStatus": "PUBLISHED",
     "templateVersion": "1.0.3",
     "contentHash": "46fd6aff450955e5",
-    "viewCount": 0
-  },
-  {
-    "postId": "POST-F778E7BE",
-    "slug": "pectaa-field-force-jobs-2026",
-    "title": "PECTAA Field Force Jobs 2026 – 30 Posts, Matric Pass, Salary Rs. 61,086",
-    "category": "General",
-    "tags": [
-      "PECTAA Field Force Jobs 2026"
-    ],
-    "postDate": "2026-12-18",
-    "modifiedDate": "2026-12-18",
-    "author": "Matti Ullah Khan",
-    "bodyHtml": "",
-    "featuredImage": "https://alljobspreparation.github.io/preparation/assets/images/pectaa-field-force-jobs-2026.webp",
-    "relatedPostIds": [
-      "POST-1031943E",
-      "POST-2DD7DAA6"
-    ],
-    "publishStatus": "PUBLISHED",
-    "templateVersion": "1.0.3",
-    "contentHash": "",
     "viewCount": 0
   }
 ]
